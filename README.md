@@ -27,6 +27,16 @@ If two or more locations are possible, the agent shows a list and waits until yo
 
 If the change is not clear or is too large, the agent stops and makes no change. Then the agent recommends the full procedure.
 
+## Install the skill
+
+Install Easy Peasy from this repository with the `skills` CLI:
+
+```bash
+npx skills add Pc33x/easy-peasy
+```
+
+Add `-g` to install it globally instead of in the current project.
+
 ## Use the skill
 
 In the chat, type `/easy-peasy` and your instruction:
