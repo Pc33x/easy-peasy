@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="760" height="128" viewBox="0 0 760 128" role="img" aria-labelledby="title desc">
+  <title id="title">Good fits</title>
+  <desc id="desc">/easy-peasy Change the "Submit" label to "Save changes" on the profile form. /easy-peasy In canRetry, allow three retries instead of four. /easy-peasy Set the session timeout in config/auth.ts to 30 minutes.</desc>
+  <style>
+    text { font-family: ui-monospace, SFMono-Regular, Menlo, Consolas, monospace; font-size: 15px; fill: #3D2E00; }
+    .tag { font-family: system-ui, -apple-system, "Segoe UI", sans-serif; font-size: 12px; font-weight: 700; fill: #8A6A00; }
+    .cmd { fill: #C98F00; font-weight: 700; }
+  </style>
+  <rect x="1" y="1" width="758" height="126" rx="10" fill="#FFF6C7" stroke="#E8C547"/>
+  <rect x="1" y="1" width="8" height="126" rx="4" fill="#F2B705"/>
+  <text class="tag" x="28" y="26">GOOD FIT</text>
+  <text x="28" y="56" xml:space="preserve"><tspan class="cmd">/easy-peasy</tspan> Change the "Submit" label to "Save changes" on the profile form</text>
+  <text x="28" y="80" xml:space="preserve"><tspan class="cmd">/easy-peasy</tspan> In canRetry, allow three retries instead of four</text>
+  <text x="28" y="104" xml:space="preserve"><tspan class="cmd">/easy-peasy</tspan> Set the session timeout in config/auth.ts to 30 minutes</text>
+</svg>

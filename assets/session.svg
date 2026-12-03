@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="760" height="340" viewBox="0 0 760 340" role="img" aria-labelledby="title desc">
+  <title id="title">Example Easy Peasy session</title>
+  <desc id="desc">User asks to change the Submit button text to Save. Easy Peasy finds 3 possible locations and asks which one. User picks 1. Easy Peasy changes src/locales/en.json profile.submit from Submit to Save, notes no builds or tests were run, suggests npm test -- ProfileForm, and warns that de.json and fr.json still use the old text.</desc>
+  <style>
+    text { font-family: ui-monospace, SFMono-Regular, Menlo, Consolas, monospace; font-size: 14px; fill: #3D2E00; }
+    .tag { font-family: system-ui, -apple-system, "Segoe UI", sans-serif; font-size: 12px; font-weight: 700; fill: #8A6A00; }
+    .you { fill: #C98F00; font-weight: 700; }
+    .dim { fill: #8A7A4A; }
+    .ok { fill: #5C7A00; font-weight: 700; }
+  </style>
+  <rect x="1" y="1" width="758" height="338" rx="10" fill="#FFF6C7" stroke="#E8C547"/>
+  <text class="tag" x="24" y="26">SESSION</text>
+  <g xml:space="preserve">
+    <text x="24" y="56"><tspan class="you">&gt; /easy-peasy</tspan> Change the "Submit" button text to "Save"</text>
+    <text x="24" y="90">I found 3 possible locations. Which one?</text>
+    <text x="24" y="112">1. src/profile/ProfileForm.tsx:42  <tspan class="dim">&lt;Button&gt;{t('profile.submit')}&lt;/Button&gt;</tspan></text>
+    <text x="24" y="134">2. src/billing/BillingForm.tsx:88  <tspan class="dim">&lt;Button&gt;Submit&lt;/Button&gt;</tspan></text>
+    <text x="24" y="156">3. src/ui/Form.tsx:12              <tspan class="dim">default submit label, used by 31 forms</tspan></text>
+    <text x="24" y="190"><tspan class="you">&gt; 1</tspan></text>
+    <text x="24" y="224"><tspan class="ok">Changed</tspan> src/locales/en.json: profile.submit "Submit" → "Save"</text>
+    <text x="24" y="246"><tspan class="dim">Not verified: no builds or tests were run.</tspan></text>
+    <text x="24" y="268"><tspan class="dim">To verify: npm test -- ProfileForm</tspan></text>
+    <text x="24" y="290"><tspan class="dim">Heads-up: de.json and fr.json still use the old text.</tspan></text>
+  </g>
+</svg>

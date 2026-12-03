@@ -1,0 +1,48 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="760" height="400" viewBox="0 0 760 400" role="img" aria-labelledby="title desc">
+  <title id="title">Easy Peasy token and time comparison</title>
+  <desc id="desc">Bar chart. For both token use and time, a normal prompt is 100 percent and Easy Peasy is 50 percent.</desc>
+  <style>
+    text { font-family: system-ui, -apple-system, "Segoe UI", sans-serif; fill: #3D2E00; }
+    .heading { font-size: 18px; font-weight: 700; }
+    .axis { font-size: 13px; fill: #8A7A4A; }
+    .cat { font-size: 15px; font-weight: 600; }
+    .value { font-size: 14px; font-weight: 700; }
+    .legend { font-size: 14px; }
+  </style>
+  <rect x="1" y="1" width="758" height="398" rx="14" fill="#FFFDF5" stroke="#E8C547"/>
+
+  <text class="heading" x="30" y="42">Relative cost per task</text>
+  <rect x="470" y="29" width="16" height="16" rx="3" fill="#D9D2BF"/>
+  <text class="legend" x="494" y="42">Normal prompt</text>
+  <rect x="610" y="29" width="16" height="16" rx="3" fill="#F2B705"/>
+  <text class="legend" x="634" y="42">Easy Peasy</text>
+
+  <g stroke="#EFE6C8">
+    <line x1="80" y1="90" x2="730" y2="90"/>
+    <line x1="80" y1="150" x2="730" y2="150"/>
+    <line x1="80" y1="210" x2="730" y2="210"/>
+    <line x1="80" y1="270" x2="730" y2="270"/>
+  </g>
+  <line x1="80" y1="330" x2="730" y2="330" stroke="#8A7A4A"/>
+  <g class="axis" text-anchor="end">
+    <text x="70" y="94">100%</text>
+    <text x="70" y="154">75%</text>
+    <text x="70" y="214">50%</text>
+    <text x="70" y="274">25%</text>
+    <text x="70" y="334">0%</text>
+  </g>
+
+  <rect x="150" y="90" width="90" height="240" rx="6" fill="#D9D2BF"/>
+  <text class="value" x="195" y="80" text-anchor="middle">100%</text>
+  <rect x="256" y="210" width="90" height="120" rx="6" fill="#F2B705"/>
+  <text class="value" x="301" y="200" text-anchor="middle">50%</text>
+  <text class="cat" x="248" y="358" text-anchor="middle">Token use</text>
+
+  <rect x="464" y="90" width="90" height="240" rx="6" fill="#D9D2BF"/>
+  <text class="value" x="509" y="80" text-anchor="middle">100%</text>
+  <rect x="570" y="210" width="90" height="120" rx="6" fill="#F2B705"/>
+  <text class="value" x="615" y="200" text-anchor="middle">50%</text>
+  <text class="cat" x="562" y="358" text-anchor="middle">Time</text>
+
+  <text class="axis" x="730" y="386" text-anchor="end">Normal prompt = 100% · lower is better</text>
+</svg>

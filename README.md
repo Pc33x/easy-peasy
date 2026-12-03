@@ -1,90 +1,85 @@
-# Easy Peasy
+<p align="center">
+  <img src="assets/banner.svg" alt="Easy Peasy — small edits, no ceremony" width="760">
+</p>
 
-Easy Peasy is an agent skill for small and clear code changes. The agent finds the correct location, makes the smallest possible change, and does not run builds, tests, or linters.
+<p align="center">
+  <a href="LICENSE"><img alt="License: MIT" src="https://img.shields.io/badge/license-MIT-F2B705?style=flat-square&labelColor=3D2E00"></a>
+  <a href="https://www.skills.sh/pc33x/easy-peasy/easy-peasy"><img alt="Install easy-peasy" src="https://img.shields.io/badge/install-easy--peasy-F2B705?style=flat-square&labelColor=3D2E00"></a>
+</p>
 
-Use Easy Peasy to change UI text, a constant, a condition, or one function.
+<h3 align="center">Tired of an agent running the whole test suite for a one-line UI change?</h3>
 
-## The problem
+Fix a typo, adjust a button label, tweak a constant, or clean up a small AI-generated rough edge — without turning it into a full-project task. Easy Peasy helps the agent **find the right source** and **make the smallest change**. That's it.
 
-When an agent makes a small change in a large codebase, you usually get one of two bad results:
+<p align="center">
+  <img src="assets/tradeoff.svg" alt="The trade-off: Easy Peasy skips builds, tests, and linters. Use it when the change is clear and local, not when you need a bug investigation or a risky change verified." width="760">
+</p>
 
-- **The change is slow.** In the full procedure, the agent examines many files, writes new tests, and runs the full build. For a change to one line, you can wait 20 minutes or more.
-- **The change is fast but incorrect.** The same text or value is frequently in many files. The agent can change a copy, a test, or a generated file, but not the source. Other code can also use the value. Thus, a change for one screen can also change other screens.
+---
 
-## How Easy Peasy helps
+## Quick start
 
-Easy Peasy is fast because the agent does not run builds, tests, or linters. The change is accurate because the agent first finds the correct location.
-
-The agent uses this procedure:
-
-1. **Find the location.** The agent starts with the file path, function name, UI text, or error message in your prompt.
-2. **Find the source.** The agent changes the value at its source, for example in a locale file or a config file. The agent does not change copies or generated files.
-3. **Find the effect.** The agent finds the other code that uses the value. If that code is not part of your task, the agent waits until you agree to the change.
-4. **Make the change.** The agent makes only the necessary changes. If a test contains the value, the agent also changes that test.
-5. **Report.** The agent shows the changed files and the checks that it did not do. If the agent knows a test command, it also shows that command.
-
-If two or more locations are possible, the agent shows a list and waits until you select one.
-
-If the change is not clear or is too large, the agent stops and makes no change. Then the agent recommends the full procedure.
-
-## Install the skill
-
-Install Easy Peasy from this repository with the `skills` CLI:
+**1. Install** with the skills CLI <a href="https://skills.sh/"><img alt="skills.sh" src="https://img.shields.io/badge/skills.sh-F2B705?style=flat-square" align="absmiddle"></a>
 
 ```bash
 npx skills add Pc33x/easy-peasy
 ```
 
-Add `-g` to install it globally instead of in the current project.
+Add **-g** to install globally instead of in the current project.
 
-## Use the skill
+**2. Run /easy-peasy** followed by a specific instruction:
 
-In the chat, type `/easy-peasy` and your instruction:
+<img src="assets/run.svg" alt='/easy-peasy Change the "Submit" label to "Save changes" on the profile form' width="760">
 
-```text
-/easy-peasy Change the "Submit" label to "Save changes" on the profile form
-```
+Tip: include a file path, function name, or exact text when you know it. Easy Peasy never starts on its own — you invoke it.
 
-The agent does not start Easy Peasy automatically. You must type the slash command.
+---
 
-To help the agent, put a file path, a function name, or the UI text in your prompt.
+## At a glance
+
+| | Full workflow | Easy Peasy |
+|:--|:--|:--|
+| **Best for** | Investigations, broad or risky changes | Small, well-defined edits |
+| **Approach** | Explore, change, run checks | Locate source, minimal edit, skip checks |
+| **Trade-off** | Slower, more verification | Faster, less verification |
+
+## What to expect
+
+In my tests on medium and large codebases, Easy Peasy used about **half the tokens** and took about **half the time** of a normal prompt with a full workflow.
+
+<p align="center">
+  <img src="assets/comparison-bars.svg" alt="Bar chart: normal prompt 100%, Easy Peasy 50% for both token use and time." width="760">
+</p>
+
+<sub>Observed results, not a formal benchmark or a guarantee. Actual numbers depend on your prompt, task, codebase, model, and situation.</sub>
+
+---
+
+## When to use it
+
+| Great fit | Use a full workflow instead |
+|:--|:--|
+| Change a button label or other UI text | Investigate a bug or an intermittent failure |
+| Update a constant or a simple condition | Rename something across the codebase |
+| Make a local change to one function | Change an API, schema, or dependency |
+| Fix a typo or polish a small AI-generated rough edge | Broad refactors or anything that needs tests to prove it's correct |
+
+If a request is unclear, has several plausible targets, or turns out bigger than a local edit, Easy Peasy **stops and asks** instead of guessing, and suggests a full workflow when needed.
 
 ## Examples
 
-These prompts are good for Easy Peasy:
+<img src="assets/examples-good.svg" alt="Good fits: change a profile form label, allow three retries in canRetry, set the session timeout in config/auth.ts to 30 minutes." width="760">
 
-```text
-/easy-peasy Change the "Submit" label to "Save changes" on the profile form
-/easy-peasy In canRetry, allow three retries instead of four
-/easy-peasy Set the session timeout in config/auth.ts to 30 minutes
-```
+<img src="assets/examples-bad.svg" alt="Better handled by a full workflow: investigate checkout failures, rename UserId to AccountId everywhere, upgrade React to version 19." width="760">
 
-These prompts are not applicable to Easy Peasy. The agent stops and makes no change:
+### What a session looks like
 
-```text
-/easy-peasy Investigate why checkout sometimes fails
-/easy-peasy Rename UserId to AccountId everywhere
-/easy-peasy Upgrade React to version 19
-```
+If a label appears in several places, Easy Peasy asks you to choose instead of picking one at random:
 
-In this example, the agent finds three possible locations:
+<img src="assets/session.svg" alt="Example session: Easy Peasy finds 3 possible locations for the Submit label, asks which one, then changes only the chosen one and lists what was not verified." width="760">
 
-```text
-> /easy-peasy Change the "Submit" button text to "Save"
-
-I found 3 possible locations. Which one?
-1. src/profile/ProfileForm.tsx:42  <Button>{t('profile.submit')}</Button>
-2. src/billing/BillingForm.tsx:88  <Button>Submit</Button>
-3. src/ui/Form.tsx:12              default submit label, used by 31 forms
-
-> 1
-
-Changed src/locales/en.json: profile.submit "Submit" → "Save"
-Not verified: no builds or tests were run.
-To verify: npm test -- ProfileForm
-Heads-up: de.json and fr.json still use the old text.
-```
+---
 
 ## License
 
-Easy Peasy uses the MIT license. Refer to [LICENSE](LICENSE).
+MIT — see the LICENSE file. <a href="LICENSE"><img alt="License: MIT" src="https://img.shields.io/badge/license-MIT-F2B705?style=flat-square&labelColor=3D2E00" align="absmiddle"></a>

@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="760" height="128" viewBox="0 0 760 128" role="img" aria-labelledby="title desc">
+  <title id="title">Better handled by a full workflow</title>
+  <desc id="desc">/easy-peasy Investigate why checkout sometimes fails. /easy-peasy Rename UserId to AccountId everywhere. /easy-peasy Upgrade React to version 19.</desc>
+  <style>
+    text { font-family: ui-monospace, SFMono-Regular, Menlo, Consolas, monospace; font-size: 15px; fill: #6B5E3A; }
+    .tag { font-family: system-ui, -apple-system, "Segoe UI", sans-serif; font-size: 12px; font-weight: 700; fill: #8A7A4A; }
+    .cmd { fill: #A89868; font-weight: 700; }
+  </style>
+  <rect x="1" y="1" width="758" height="126" rx="10" fill="#F7F3E6" stroke="#D9D2BF"/>
+  <rect x="1" y="1" width="8" height="126" rx="4" fill="#C9BFA3"/>
+  <text class="tag" x="28" y="26">USE A FULL WORKFLOW</text>
+  <text x="28" y="56" xml:space="preserve"><tspan class="cmd">/easy-peasy</tspan> Investigate why checkout sometimes fails</text>
+  <text x="28" y="80" xml:space="preserve"><tspan class="cmd">/easy-peasy</tspan> Rename UserId to AccountId everywhere</text>
+  <text x="28" y="104" xml:space="preserve"><tspan class="cmd">/easy-peasy</tspan> Upgrade React to version 19</text>
+</svg>

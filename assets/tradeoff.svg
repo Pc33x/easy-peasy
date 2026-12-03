@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="760" height="84" viewBox="0 0 760 84" role="img" aria-labelledby="title desc">
+  <title id="title">The trade-off</title>
+  <desc id="desc">Easy Peasy skips builds, tests, and linters. Use it when the change is clear and local, not when you need a bug investigation or a risky change verified.</desc>
+  <style>
+    text { font-family: system-ui, -apple-system, "Segoe UI", sans-serif; font-size: 15px; fill: #3D2E00; }
+    .b { font-weight: 700; }
+  </style>
+  <rect x="1" y="1" width="758" height="82" rx="10" fill="#FFF6C7" stroke="#E8C547"/>
+  <rect x="1" y="1" width="8" height="82" rx="4" fill="#F2B705"/>
+  <text x="28" y="35"><tspan class="b">The trade-off:</tspan> Easy Peasy skips builds, tests, and linters. Use it when the change</text>
+  <text x="28" y="60">is clear and local, not when you need a bug investigation or a risky change verified.</text>
+</svg>

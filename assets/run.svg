@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="760" height="84" viewBox="0 0 760 84" role="img" aria-labelledby="title">
+  <title id="title">/easy-peasy Change the "Submit" label to "Save changes" on the profile form</title>
+  <style>
+    text { font-family: ui-monospace, SFMono-Regular, Menlo, Consolas, monospace; font-size: 15px; fill: #3D2E00; }
+    .tag { font-family: system-ui, -apple-system, "Segoe UI", sans-serif; font-size: 12px; font-weight: 700; fill: #8A6A00; }
+    .cmd { fill: #C98F00; font-weight: 700; }
+  </style>
+  <rect x="1" y="1" width="758" height="82" rx="10" fill="#FFF6C7" stroke="#E8C547"/>
+  <text class="tag" x="24" y="26">PROMPT</text>
+  <text x="24" y="58" xml:space="preserve"><tspan class="cmd">/easy-peasy</tspan> Change the "Submit" label to "Save changes" on the profile form</text>
+</svg>
