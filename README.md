@@ -64,7 +64,7 @@ In my tests on medium and large codebases, Easy Peasy used about **half the toke
 | Make a local change to one function | Change an API, schema, or dependency |
 | Fix a typo or polish a small AI-generated rough edge | Broad refactors or anything that needs tests to prove it's correct |
 
-If a request is unclear, has several plausible targets, or turns out bigger than a local edit, Easy Peasy **stops and asks** instead of guessing, and suggests a full workflow when needed.
+If a request is unclear, has several plausible targets, or turns out bigger than a local edit, Easy Peasy **stops and asks** (at most three questions) instead of guessing, and suggests a full workflow when needed.
 
 ## Examples
 

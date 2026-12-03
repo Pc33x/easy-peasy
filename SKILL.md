@@ -36,8 +36,10 @@ Not a fit: "Investigate why checkout sometimes fails." "Rename `UserId` to `Acco
 
 ## Ambiguity
 
+Ask at most three questions per request. If you'd need a fourth, bail out instead.
+
 - One clear target: proceed without asking.
-- Several plausible targets: ask one question with a numbered list of candidates (path and one line of context), then wait.
+- Several plausible targets: ask one question with a numbered list of candidates (path and one line of context), then wait. Check their blast radius (step 3) before asking and note shared ones, so the pick also confirms the change.
 - Nothing found after about five focused searches: say what you searched, and ask for a path or symbol.
 
 ## Bail out
